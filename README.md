@@ -6,11 +6,11 @@ TripTuki 🌍✈️ is a modern and fully responsive Travel & Hotel Booking Webs
 
 🚀 Features
 
- ✅ Hotel Booking Cards with Pricing & Details
- ✅ Destination Pages (Indonesia, London, Italy, Japan etc.)
- ✅ Interactive Gallery Section
- ✅ Contact Form with Business Information
- ✅ Sticky Navigation Bar & Footer with Multiple Sections
+ ✅ Hotel Booking Cards with Pricing & Details 
+ ✅ Destination Pages (Indonesia, London, Italy, Japan etc.) 
+ ✅ Interactive Gallery Section 
+ ✅ Contact Form with Business Information 
+ ✅ Sticky Navigation Bar & Footer with Multiple Sections 
 
  
 🛠️ Technologies Used
